@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router';
 import './styles/App.css'
-import Index from './pages/index'
+import Index from './pages/Index'
 import Console from './pages/Console'
 
 function App () {
