@@ -1,0 +1,30 @@
+.container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    transition: all;
+    transition-duration: 300.ms;
+}
+
+.scrolled {
+    background-color: #0d0d0f;
+    opacity: 80;
+    backdrop-filter: blur(24px);
+    border-bottom-width: 1px;
+    border-color: rgb(124 58 237 / 0.2)
+}
+
+.exposed {
+    background: transparent;
+}
+
+.items-wrapper {
+    height: 16px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    
+}
